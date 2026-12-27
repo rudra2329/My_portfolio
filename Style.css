@@ -427,3 +427,27 @@ footer p {
         font-size: 14px;
     }
 }
+@media screen and (max-width: 768px) {
+    body {
+        font-size: 16px;
+    }
+
+    .hero {
+        min-height: 100vh;
+        padding: 80px 20px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero p {
+        font-size: 17px;
+        line-height: 1.6;
+    }
+
+    .hero-buttons .btn {
+        padding: 14px 22px;
+        font-size: 16px;
+    }
+}
